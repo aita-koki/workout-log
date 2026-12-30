@@ -1,0 +1,43 @@
+.muscleMap {
+  position: absolute;
+  inset: 18px 10px 78px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+}
+
+.muscleMap canvas {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.recoveryLegend {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 12px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: #d7e4d2;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 14px;
+}
+
+.recoveryLegend li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.recoveryLegend span {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  flex: 0 0 auto;
+}
